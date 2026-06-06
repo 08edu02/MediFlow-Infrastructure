@@ -1,0 +1,18 @@
+{
+  "users": [{"name": "admin", "password": "Rabbit_P@ss!", "tags": "administrator"}],
+  "vhosts": [{"name": "/"}],
+  "permissions": [{"user": "admin", "vhost": "/", "configure": ".*", "write": ".*", "read": ".*"}],
+  "exchanges": [
+    {"name": "mediflow.events", "vhost": "/", "type": "topic", "durable": true, "auto_delete": false}
+  ],
+  "queues": [
+    {"name": "appointment.created", "vhost": "/", "durable": true, "auto_delete": false},
+    {"name": "appointment.cancelled", "vhost": "/", "durable": true, "auto_delete": false},
+    {"name": "payment.completed", "vhost": "/", "durable": true, "auto_delete": false},
+    {"name": "notification.email", "vhost": "/", "durable": true, "auto_delete": false}
+  ],
+  "bindings": [
+    {"source": "mediflow.events", "vhost": "/", "destination": "appointment.created", "destination_type": "queue", "routing_key": "appointment.created"},
+    {"source": "mediflow.events", "vhost": "/", "destination": "notification.email", "destination_type": "queue", "routing_key": "notification.*"}
+  ]
+}
