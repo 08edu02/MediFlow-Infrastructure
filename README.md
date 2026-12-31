@@ -2,7 +2,7 @@
 
 Contenedores de Docker para dos API de citas médicas con .NET 10: [MediFlow.Clean](https://github.com/08edu02/MediFlow.Clean), con Clean Architecture, y [MediFlow.Layered](https://github.com/08edu02/MediFlow.Layered), con arquitectura en capas.
 
-Es un proyecto breve de un curso de .NET, hecho para demostrar lo aprendido.
+Es un proyecto breve del programa Arquitectura de Software en .NET 10, de Galaxy Training, hecho para demostrar lo aprendido.
 
 ## Servicios
 
